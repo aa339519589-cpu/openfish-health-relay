@@ -1,0 +1,17 @@
+{
+  "name": "openfish-health-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Private HTTPS relay for Actually Free Health Data (open-health-export/v1) to OpenFish",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
